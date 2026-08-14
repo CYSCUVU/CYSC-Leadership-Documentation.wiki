@@ -6,7 +6,7 @@ Before **Fall Semester** starts, we will need to re-register the club. This indi
 
 To re-register our club, go to [the clubs office page](https://www.uvu.edu/clubs/), and click on *Club Re-Registration*.
 
-<img width="1181" height="374" alt="Screenshot 2026-08-14 at 9 11 41 AM" src="https://github.com/user-attachments/assets/b844ea8b-5248-490f-9706-2ba902dfd294" />
+<img width="auto" height="auto" alt="Screenshot 2026-08-14 at 9 11 41 AM" src="https://github.com/user-attachments/assets/b844ea8b-5248-490f-9706-2ba902dfd294" />
 
 The form you will fill out is very self explanatory, however at the end, you will need to submit a spreadsheet with at least **6 active students** on it who will agree to be active in the Cybersecurity Club for the following semester. Any 6 will do, as 6 is the minimum amount of members needed in order for the clubs office to recognize us as a club. 
 
