@@ -11,9 +11,9 @@ To re-register our club, go to [the clubs office page](https://www.uvu.edu/clubs
 The form you will fill out is very self explanatory, however at the end, you will need to submit a spreadsheet with at least **6 active students** on it who will agree to be active in the Cybersecurity Club for the following semester. Any 6 will do, as 6 is the minimum amount of members needed in order for the clubs office to recognize us as a club. 
 
 ## Club Scheduling 
-Next, you want to reserve a room as *fast* as possible as other clubs will swoop in and take all the best rooms first. In previous semesters, we've scheduled out 6-8 PM. 
+Next, you want to reserve a room as *fast* as possible as other clubs will swoop in and take all the best rooms first. In previous semesters, we've scheduled out every Tuesday 6-8 PM. 
 
-To schedule a meeting room for our club, again, [go to the clubs office page](https://www.uvu.edu/clubs/), click on *forms* then, select *Scheduling Request*.
+To schedule a meeting room for our club, again, [go to the clubs office page](https://www.uvu.edu/clubs/), click on *forms*, then, select *Scheduling Request*.
 
 <img width="auto" height="auto" alt="Screenshot 2026-08-27 at 2 26 42 PM" src="https://github.com/user-attachments/assets/e4e8bb2a-2db7-4d84-85dc-d68b30a2624b" />
 
