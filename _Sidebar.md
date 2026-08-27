@@ -1,5 +1,5 @@
 [Home](./)
 - [Before Semester](./before_semester)
-  - [Re-Registration](./before_semester#reregistration)
+  - [Re-Registration](./before_semester#club-re-registration)
 - [During Semester](./during_semester)
 - [Club Assets](./club_assets)
