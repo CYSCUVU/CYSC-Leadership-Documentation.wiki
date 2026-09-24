@@ -6,6 +6,7 @@ We have a club email `CyberSecClub@uvu.edu`. This is where we've tied all main c
  1. By logging in directly with the email & password. 
  2. By adding club leadership directly to the delegate system. This will let anyone added be able to view emails received to *CyberSecClub@uvu.edu* directly in their student inbox!
 
+### Club Email Delegates
 In order to manage delegates for our club email, follow these steps. NOTE that you need to be setup as the **"owner"** in order to make changes! (Refer to next section regarding "owning" the club email).
  1. Go to [ais-linux6.uvu.edu/idm/email/delegates](https://ais-linux6.uvu.edu/idm/email/delegates.php) & sign in with the *UVU Club Email* credentials.
 <img width="auto" height="auto" alt="Screenshot 2026-09-24 at 1 43 10 PM" src="https://github.com/user-attachments/assets/f15307d3-1b5d-47fe-9459-aeb399522d98"/>
